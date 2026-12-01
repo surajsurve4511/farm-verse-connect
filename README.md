@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # SmartFarm Direct - Local Setup Guide
 
@@ -138,3 +139,130 @@ yarn build
 
 For questions or support, contact:
 - Email: support@smartfarmdirect.com
+=======
+# 🌾 FarmVerse Connect (SmartFarm Direct) — AI-Integrated Direct Agricultural Marketplace
+
+> Self-hosted, AI-enabled direct-to-consumer agricultural commerce platform empowering farmers to sell produce directly to consumers, restaurants, and wholesale institutions with transparent price discovery and multi-database support (SQL & MongoDB).
+
+---
+
+## 📐 System Architecture
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                 Client Layer (React 18 + TypeScript)        │
+│  ┌──────────────────┐  ┌────────────────┐  ┌──────────────┐ │
+│  │ Farmer Portal    │  │ Buyer Store    │  │ Wholesale &  │ │
+│  │ (Crops & Yields) │  │ (Cart & Order) │  │ B2B Quotes   │ │
+│  └─────────┬────────┘  └───────┬────────┘  └──────┬───────┘ │
+└────────────┼───────────────────┼──────────────────┼─────────┘
+             │                   │                  │
+             ▼                   ▼                  ▼
+┌─────────────────────────────────────────────────────────────┐
+│                 Agricultural Logic & Market Matching        │
+│  ┌───────────────────────────────────────────────────────┐  │
+│  │ Dynamic Fair-Price Discovery & AI Market Guidance     │  │
+│  │ Harvest Scheduling, Freshness Rating & Geolocation   │  │
+│  │ Order Lifecycle & Delivery Coordination               │  │
+│  └─────────────────────────────┬─────────────────────────┘  │
+└────────────────────────────────┼────────────────────────────┘
+                                 │
+                                 ▼
+┌─────────────────────────────────────────────────────────────┐
+│                 Dual Database Connectivity Tier             │
+│  ┌─────────────────────────┐     ┌───────────────────────┐  │
+│  │ Relational SQL Layer    │     │ Document Store Layer  │  │
+│  │ (`Connect with SQL`)    │     │ (`New_try_connect_...`)│ │
+│  │ ACID Transactions & POS │     │ Flexible Crop Catalogs│  │
+│  └─────────────────────────┘     └───────────────────────┘  │
+└─────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## ✨ Key Features
+
+- **Direct Farmer-to-Consumer Commerce**: Eliminates exploitative middlemen, enabling farmers to retain fair market margins while offering fresh farm-gate prices to buyers.
+- **Dynamic Fair-Price Engine**: AI-assisted market pricing analytics factoring in regional wholesale mandi rates, harvest seasonality, and transportation overhead.
+- **Produce Catalog & Harvest Scheduling**: Farmers can list current inventory and future harvest dates, allowing buyers to pre-order fresh batches.
+- **Dual Database Adapters**: Modular architecture supporting both structured relational SQL (`Connect with SQL`) and flexible NoSQL (`MongoDB`) data storage.
+- **Responsive Mobile-First Interface**: Built with Vite, React, TypeScript, and shadcn/ui components optimized for low-bandwidth rural mobile networks.
+
+---
+
+## 💻 Tech Stack
+
+| Category | Technology | Description |
+|---|---|---|
+| **Frontend Framework** | React 18, TypeScript | Type-safe, component-driven user interface |
+| **Bundler & Tooling** | Vite, Bun | Modern build system and high-speed package execution |
+| **UI Design System** | Tailwind CSS & shadcn/ui | Polished, accessible, responsive component library |
+| **Database Connectors** | SQL (MySQL / Postgres) & MongoDB | Dual relational and NoSQL storage adapters |
+| **Documentation** | PDF & PPTX Specs | `SmartFarm Direct A Self-Hosted AI-Integrated Marketplace.pdf` |
+
+---
+
+## 📋 Prerequisites & System Requirements
+
+- **Node.js**: v18.0.0 or higher (or Bun runtime)
+- **Database**: MySQL Server v8.0+ or MongoDB Community Server
+- **Package Manager**: `npm`, `pnpm`, or `bun`
+- **Modern Browser**: Chrome, Firefox, Safari, or Edge
+
+---
+
+## 🚀 Installation & Quickstart
+
+```bash
+# 1. Navigate to the frontend marketplace directory
+cd "/home/suraj/Suraj/MY_OS/Farm to Direct You/farm-verse-connect-main/farm-verse-connect-main"
+
+# 2. Install dependencies
+npm install
+
+# 3. Launch Vite development server
+npm run dev
+
+# 4. Build production bundle
+npm run build
+```
+The marketplace portal will run locally at `http://localhost:5173`.
+
+### Connecting Database Backends
+```bash
+# To launch the SQL connector:
+cd "/home/suraj/Suraj/MY_OS/Farm to Direct You/Connect with SQL"
+# Configure db credentials and run backend scripts
+
+# To launch MongoDB connector:
+cd "/home/suraj/Suraj/MY_OS/Farm to Direct You/New_try_connect_mongo_db"
+# Configure MONGODB_URI and run adapter
+```
+
+---
+
+## 📂 Directory Structure
+
+```
+Farm to Direct You/
+├── SmartFarm Direct A Self-Hosted AI-Integrated Marketplace (1).pdf # Architecture & pitch spec
+├── SmartFarm Direct.pptx       # Presentation deck
+├── Prompt.txt                  # System prompt engineering and requirements
+├── Connect with SQL/           # Relational SQL schema, queries, and connectors
+├── New_try_connect_mongo_db/   # MongoDB database adapter and models
+└── farm-verse-connect-main/    # Production marketplace application
+    └── farm-verse-connect-main/
+        ├── package.json        # Frontend dependencies
+        ├── vite.config.ts      # Vite configuration
+        ├── tailwind.config.ts  # Tailwind styling tokens
+        └── src/                # Pages (Storefront, Farmer Dashboard, Orders)
+```
+
+---
+
+## 👤 Author & Attribution
+
+- **Author**: Suraj Prakash Surve
+- **Project**: FarmVerse Connect / SmartFarm Direct
+- **License**: Open-Source under the [MIT License](LICENSE)
+>>>>>>> 14b56b9 (Automated Teamwork Commit (Docs & Sync))
